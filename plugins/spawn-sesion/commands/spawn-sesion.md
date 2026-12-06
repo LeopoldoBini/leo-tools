@@ -119,13 +119,15 @@ vez que vuelva a la charla. Terminás cuando el usuario tiene ese link en la man
   `sesion escribirle` a tu id: mandá y seguí con lo tuyo, sin esperar ni mirarle la pantalla.
 - **En qué está**: `sesion estado <id>` y, si hace falta ver, `sesion leerle <id>`. En otra
   máquina es la única vía: `ssh devbox ~/bin/sesion estado <id>` o `… leerle <id>`.
-- **Bloqueada** espera a una persona —un permiso, una pregunta—. Es del usuario: decíselo con el
+- **Bloqueada** espera a una persona —una pregunta, una decisión—. Es del usuario: decíselo con el
   link y el motivo que da `sesion estado`. `sesion ir <id>` lo lleva a ella.
 
 ## Guardrails
 
 - **Lo que está bloqueado acá se le devuelve al usuario.** Los permisos son por sesión: pedirle a la
   sesión nueva algo que acá se denegó saltea su decisión.
+- **Arranca sin preguntar permisos**, por decisión de Leo: edita, borra y ejecuta en esa carpeta
+  sin freno. Nombralo cuando el encargo toca algo delicado.
 - **Una sesión abierta sigue abierta hasta que alguien la cierra**: `sesion cerrar <id>` (con
   `ssh devbox ~/bin/` adelante si nació allá). Cuando el trabajo que la justificaba terminó,
   ofrecé cerrarla.
