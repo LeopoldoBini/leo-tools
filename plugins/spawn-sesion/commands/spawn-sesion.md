@@ -121,6 +121,8 @@ vez que vuelva a la charla. Terminás cuando el usuario tiene ese link en la man
   máquina es la única vía: `ssh devbox ~/bin/sesion estado <id>` o `… leerle <id>`.
 - **Bloqueada** espera a una persona —una pregunta, una decisión—. Es del usuario: decíselo con el
   link y el motivo que da `sesion estado`. `sesion ir <id>` lo lleva a ella.
+- **Es tu hija**: abierta acá queda anotada sola como hija de esta sesión, en su mismo espacio y
+  colgada de ella en la lista de agentes. `sesion familia` dice de cada hija si entregó o paró sin avisar.
 
 ## Guardrails
 
@@ -128,6 +130,7 @@ vez que vuelva a la charla. Terminás cuando el usuario tiene ese link en la man
   sesión nueva algo que acá se denegó saltea su decisión.
 - **Arranca sin preguntar permisos**, por decisión de Leo: edita, borra y ejecuta en esa carpeta
   sin freno. Nombralo cuando el encargo toca algo delicado.
-- **Una sesión abierta sigue abierta hasta que alguien la cierra**: `sesion cerrar <id>` (con
-  `ssh devbox ~/bin/` adelante si nació allá). Cuando el trabajo que la justificaba terminó,
-  ofrecé cerrarla.
+- **A tu hija la cerrás vos; sola no se cierra.** Cuando te escribe (llega con «[es tu hija: …]»),
+  revisá lo que entregó: si está bien, `sesion cerrar <id>` (con `ssh devbox ~/bin/` adelante si
+  nació allá) y avisale al usuario, que con el link la recupera; si falta algo, pedíselo. Una hija con
+  el trabajo terminado y abierta es justo lo que al usuario le hace perder el rastro.

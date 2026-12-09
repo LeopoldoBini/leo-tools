@@ -1,6 +1,6 @@
 {
   "name": "spawn-sesion",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Abrir otra sesión de Claude Code con el encargo adentro —acá, en otra carpeta o en otra máquina de la flota— y hablarle con sesion, y que toda sesión arranque sabiendo si su repo está al día con GitHub.",
   "author": {
     "name": "Leopoldo Bini",
