@@ -86,7 +86,8 @@ y señales de código: `dark-patterns.md`.
 
 - **Sesgo de funnel.** Todo esto es maquinaria pre-conversión: primera visita, paywall,
   onboarding, checkout. No dice nada sobre uso recurrente, navegación, densidad de
-  información ni accesibilidad. Aplicado a una pantalla de trabajo diario, sobra.
+  información ni accesibilidad. Aplicado a una pantalla de trabajo diario, sobra; para
+  listados, búsqueda y filtros está `listados.md`.
 - **Generador de hipótesis, no evidencia.** Las fuentes afirman ganadores sin publicar
   tasas ni tamaños de muestra. Un par es una hipótesis lista para testear; presentarlo
   como "B convierte más" sin test propio es inventar el dato.

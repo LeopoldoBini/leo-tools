@@ -20,6 +20,7 @@ hace solo: tiende a agregar.
 1. `${CLAUDE_PLUGIN_ROOT}/references/slop.md` — qué se resta y con qué detector.
 2. `${CLAUDE_PLUGIN_ROOT}/references/craft.md` — las diez reglas del pase visual.
 3. `${CLAUDE_PLUGIN_ROOT}/references/ab-pairs.md`, sección **los siete lugares donde vive un delta** — el pase funcional.
+4. Si la vista es un listado, una búsqueda o un filtro: `${CLAUDE_PLUGIN_ROOT}/references/listados.md`.
 
 `principles.md` solo si necesitás el nombre canónico de un principio. Nada más se lee.
 
@@ -76,6 +77,9 @@ cifra, el ancla, la imagen, el momento del total, la objeción sin responder, el
 partida— y aplicá los que correspondan. En una pantalla de trabajo diario (sin decisión
 de compra ni compromiso) suele quedar solo el copy del control y el punto de partida: no
 fuerces el resto.
+
+Si la vista es un listado, una búsqueda o un filtro, recorré además `listados.md` y
+aplicá sus reglas: ahí es donde una pantalla de trabajo diario gana más.
 
 **Regla de construcción:** todo dato que muestres sale de datos reales del producto. Si
 el dato no existe, el elemento no se pone.

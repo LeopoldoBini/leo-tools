@@ -18,6 +18,7 @@ compromiso, si manipula.
 2. `${CLAUDE_PLUGIN_ROOT}/references/craft.md` — siempre: sus reglas son el criterio de uso y terminación.
 3. `${CLAUDE_PLUGIN_ROOT}/GLOSSARY.md` — escalas de severidad y confianza, eje ético.
 4. Solo si la pantalla pide una decisión o un compromiso (Paso 1): `references/ab-pairs.md` y `references/dark-patterns.md`.
+5. Solo si es un listado, una búsqueda o un filtro: `references/listados.md`.
 
 ## Paso 1 — Delimitar y clasificar
 
