@@ -10,8 +10,9 @@ description: Deja una vista hermosa y más usable editando su código, restando 
 Te pasan una vista y la devolvés **mejorada y andando**. No auditás, no puntuás, no
 listás lo que está mal: editás el código y mostrás el resultado.
 
-Tres pases sobre la misma vista, en este orden: **restar** (sacar el slop), **el visual**
-(que se vea terminada) y **el funcional** (que sea más fácil de usar y de decidir).
+Cuatro pases sobre la misma vista, en este orden: **restar** (sacar el slop), **el visual**
+(que se vea terminada), **la fricción** (que cueste menos usarla) y **el funcional** (que
+sea más fácil decidir).
 Restar va primero porque casi siempre es lo que más mejora y lo único que el modelo no
 hace solo: tiende a agregar.
 
@@ -70,6 +71,18 @@ con un solo primario**, **estados completos** y **contraste de texto**.
 Cierra cuando las diez reglas están **aplicadas o descartadas con motivo**, recorridas
 de una a diez. Nada de lo que agregues puede ser un indicador de `slop.md`.
 
+## Paso 4b — Fricción
+
+Lo que le cuesta al usuario usarla: la familia B de `principles.md`. Fitts, Doherty y la
+zona del pulgar ya entraron con `craft.md` (§7 y §9); acá van los otros cinco, cada uno
+aplicado o descartado con motivo:
+
+1. **Menos opciones a la vez** [B·Hick]: lo secundario a un «más» o a un menú; la recomendada primero.
+2. **Trozos que entran en la cabeza** [B·Chunking]: grupos de hasta siete; números, códigos y montos partidos; lo que hay que recordar de un paso al otro, a la vista.
+3. **Como en todas partes** [B·Jakob]: Esc cierra, Enter confirma, cerrar arriba a la derecha, un link parece link, cada icono con su significado de siempre.
+4. **La vista absorbe lo complejo** [B·Tesler]: lo que se puede calcular, completar o recordar del uso anterior no se le pide.
+5. **Fricción donde importa** [B·Fricción estratégica]: lo irreversible pide confirmar o se puede deshacer; lo demás, nada.
+
 ## Paso 5 — Pase funcional
 
 Recorré los siete lugares de `ab-pairs.md` sobre la vista —el copy del control, la
@@ -105,7 +118,7 @@ Los dos screenshots (o una línea si no se pudo levantar la app).
 Slop: N → M indicadores.
 
 ## Qué cambió
-Una línea por cambio, agrupada en "se restó", "se ve" y "se usa".
+Una línea por cambio, agrupada en "se restó", "se ve", "cuesta menos" y "se usa".
 Cada línea nombra el elemento concreto, no el principio.
 
 ## Del sistema

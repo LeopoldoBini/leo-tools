@@ -15,7 +15,7 @@ carga solo cuando está haciendo o revisando UI.
 
 | Skill | Verbo | Qué hace |
 |---|---|---|
-| `/glow-up` | **Aplicar** | Edita la vista: resta el slop, aplica las diez reglas de craft y el pase funcional, y verifica con screenshot y detector antes/después. |
+| `/glow-up` | **Aplicar** | Edita la vista: resta el slop, aplica las diez reglas de craft, el pase de fricción (menos opciones a la vez, convenciones, confirmar solo lo irreversible) y el pase funcional, y verifica con screenshot y detector antes/después. |
 | `/ui-judge` | **Juzgar** | Solo lee: slop, uso y terminación, y —si la pantalla pide un compromiso— dark patterns con asimetría de fricción. Hallazgos con `archivo:línea`. |
 
 Las dos son visibles al modelo: una skill que depende de que alguien se acuerde de
