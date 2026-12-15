@@ -103,16 +103,16 @@ EOF
   fi
 
   if [ -z "$rama" ]; then
-    sube 2; item "HEAD suelto (detached), fuera de toda rama → frenar y preguntarle al usuario en qué rama trabajar"
+    sube 2; item "HEAD suelto (detached), fuera de toda rama → antes de commitear, traer o empujar, preguntarle al usuario en qué rama trabajar"
   elif [ -n "$remotos" ] && [ -z "$up" ]; then
     sube 1; item "la rama no tiene upstream → \`git push -u $(remoto_de "$r") $rama\` para que viaje"
   fi
   if [ "$ahead" -gt 0 ] && [ "$behind" -gt 0 ]; then
-    sube 2; item "divergido: $ahead propios sin subir y $behind de $up sin traer → frenar y preguntarle al usuario"
+    sube 2; item "divergido: $ahead propios sin subir y $behind de $up sin traer → no hacer pull, merge, rebase ni push sin preguntarle al usuario"
   elif [ "$behind" -gt 0 ] && [ "$sucios" -eq 0 ]; then
     sube 2; item "atrasado $behind y limpio → \`git pull --ff-only\` antes de trabajar"
   elif [ "$behind" -gt 0 ]; then
-    sube 2; item "atrasado $behind con cambios sin commitear → frenar y preguntarle al usuario antes de traer"
+    sube 2; item "atrasado $behind con cambios sin commitear → no traer (pull, merge, rebase) sin preguntarle al usuario"
   elif [ "$ahead" -gt 0 ]; then
     sube 1; item "commits sin subir: $ahead → \`git push\` cuando corresponda"
   fi
@@ -150,7 +150,7 @@ if [ "$peor" -eq 0 ]; then
 else
   echo "al-dia: ${nombres[$peor]} (git de esta carpeta frente a GitHub)$parte"
   if [ "$modo" = parte ]; then
-    echo "Qué hacer: con rojo, frenar y contárselo al usuario antes de tocar nada — salvo \"atrasado y limpio\", que se resuelve haciendo primero el \`git pull --ff-only\`. Amarillo: tenerlo presente."
+    echo "Qué hacer: con rojo, no hagas pull, merge, rebase ni push en ese repo sin contárselo al usuario: hay trabajo que no es tuyo o historia que se separó. El resto del encargo sigue. \"Atrasado y limpio\" se resuelve con \`git pull --ff-only\`. Amarillo: tenerlo presente."
   fi
 fi
 

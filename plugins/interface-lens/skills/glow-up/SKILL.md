@@ -1,6 +1,6 @@
 ---
 name: glow-up
-description: Deja una vista hermosa y más usable editando su código, restando el AI slop y verificando con screenshot antes/después. Usar al pulir, rediseñar o "dejar impecable" una pantalla existente, o al terminar una UI que generó un agente.
+description: Deja hermosa y más usable una vista existente editando su código: resta el AI slop y verifica con screenshot antes/después. Usar al pulirla o al cerrar una UI generada por agente. UI nueva o estética de cero: frontend-design.
 ---
 
 <!-- model-invocable: pulir una vista es trabajo de edición sobre código que ya existe, no orquestación: no crea issues, no despacha subagentes, no mergea. Tiene que poder cargarla el agente que está haciendo UI, sin que Leo se acuerde de pedirla. -->
