@@ -104,7 +104,8 @@ el dato no existe, el elemento no se pone.
 1. Screenshot del **después**, misma vista, mismo viewport, y otro a **360px** de ancho:
    sin scroll horizontal, sin nada cortado.
 2. Detector otra vez: el número de indicadores **baja o se justifica**.
-3. Recorrer con **teclado**: cada control alcanzable y con foco visible.
+3. Recorrer con **teclado**: foco siempre visible, y cada grupo, menú y diálogo responde
+   como dice la tabla de `craft.md` §7.
 4. La app compila y la vista no perdió funcionalidad (handlers conectados, datos llegando).
 
 Si el después no se ve mejor que el antes, no terminó: volvé al Paso 3. El screenshot

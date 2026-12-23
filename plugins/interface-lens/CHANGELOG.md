@@ -1,5 +1,11 @@
 # CHANGELOG — interface-lens
 
+## 2.4.0 — 2026-12-23
+
+- **`craft.md` §7:** teclado según el tipo de control, nombre único por control y
+  comportamiento desde lo nativo o la librería del proyecto. `/glow-up` lo verifica en el
+  Paso 6. Tomado de la skill de [UI SDK](https://github.com/vercel-labs/ui) (Apache 2.0).
+
 ## 2.3.0 — 2026-12-23
 
 - **Nuevo:** `/copy` y `references/copy.md`: escribir o corregir el texto de una página en

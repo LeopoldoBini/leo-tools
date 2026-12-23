@@ -66,6 +66,18 @@ Todo elemento interactivo tiene los seis: **hover**, **focus-visible**, **active
 - Error con el mensaje al lado del campo que lo causó, en texto, redactado como se arregla ("falta el año") y no como falló ("input inválido").
 - Toda acción tiene feedback en menos de 100ms, aunque sea el estado *loading*. [B·Doherty]
 
+**Teclado, según el control.** Que se alcance con Tab no alcanza:
+
+| Control | Cómo responde |
+|---|---|
+| Grupo (pestañas, menú, lista de opciones, grilla, mapa con puntos) | Una sola parada de Tab; adentro, flechas, y el foco se mueve con ellas |
+| Lista larga de opciones | Tipear las primeras letras salta a la opción |
+| Menú o popup | Esc cierra y el foco vuelve al botón que lo abrió |
+| Diálogo | El foco entra al abrir, no se escapa mientras está abierto y vuelve al cerrar |
+
+- **Todo control tiene nombre**, y no se repite en la vista: en una tabla, «Acciones de Ana Díaz», no veinte «Acciones». Lo usan los lectores de pantalla y los agentes que operan la página.
+- **El comportamiento no se escribe a mano**: primero el elemento nativo, después la librería que el proyecto ya tiene (Radix, Base UI, React Aria, UI SDK). Un `div` con `role="listbox"`, `"menu"` o `"dialog"` al lado de una de ellas casi siempre es un bug. Sumar una librería nueva es decisión del proyecto, no de un pulido.
+
 ## 8. Movimiento
 
 - 150–250ms, `ease-out` para entrar y `ease-in` para salir. Más de 300ms se siente lento.
