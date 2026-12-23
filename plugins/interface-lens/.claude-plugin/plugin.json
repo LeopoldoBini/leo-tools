@@ -1,7 +1,7 @@
 {
   "name": "interface-lens",
-  "version": "2.2.1",
-  "description": "Interfaces sin AI slop: /glow-up deja una vista hermosa y más usable editando el código, /ui-judge la audita con evidencia —slop, uso y dark patterns—, y un detector mecánico mide el slop antes y después.",
+  "version": "2.3.0",
+  "description": "Interfaces sin AI slop: /glow-up deja una vista hermosa y más usable editando el código, /copy escribe el texto para que convenza, /ui-judge audita con evidencia, y un detector mide el slop antes y después.",
   "author": {
     "name": "Leopoldo Bini",
     "email": "raul.leopoldobini@gmail.com"

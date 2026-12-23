@@ -19,6 +19,7 @@ compromiso, si manipula.
 3. `${CLAUDE_PLUGIN_ROOT}/GLOSSARY.md` — escalas de severidad y confianza, eje ético.
 4. Solo si la pantalla pide una decisión o un compromiso (Paso 1): `references/ab-pairs.md` y `references/dark-patterns.md`.
 5. Solo si es un listado, una búsqueda o un filtro: `references/listados.md`.
+6. Solo si le habla a un visitante (landing, sitio, precios): `references/copy.md`.
 
 ## Paso 1 — Delimitar y clasificar
 
@@ -49,8 +50,10 @@ Las de decisión y compromiso suman el Paso 4.
 1. Corré el detector sobre los archivos (`slop.md` dice cómo) y quedate con su veredicto
    y sus `archivo:línea`.
 2. Recorré la tabla de juicio de `slop.md` sobre el render o el copy.
-3. Descartá lo que es identidad del sistema del proyecto, y decilo.
-4. Marcá todo lo **duplicado en pantalla**: el mismo dato, la misma idea o el mismo
+3. Si le habla a un visitante, pasá los títulos, la bajada y los botones por §4 y §5 de
+   `copy.md`. Una afirmación sin fuente es hallazgo de severidad alta.
+4. Descartá lo que es identidad del sistema del proyecto, y decilo.
+5. Marcá todo lo **duplicado en pantalla**: el mismo dato, la misma idea o el mismo
    control dos veces. La duplicación de código, en cambio, es del revisor de código, no
    de acá.
 
@@ -82,7 +85,7 @@ manipulación: lo segundo va al Paso 3.
 
 Cada hallazgo lleva:
 
-- **Qué** — indicador de `slop.md`, regla de `craft.md` o patrón de `dark-patterns.md`, por su nombre.
+- **Qué** — indicador de `slop.md`, regla de `craft.md`, tic de `copy.md` o patrón de `dark-patterns.md`, por su nombre.
 - **Evidencia** — `archivo:línea`, texto citado literal o posición en el screenshot. Prohibido un hallazgo cuyo sujeto sea "la interfaz".
 - **Severidad · confianza** — escalas de `GLOSSARY.md`.
 - **Fix** — instrucción implementable ("borrar el eyebrow de `Hero.tsx:12`"), no un principio.

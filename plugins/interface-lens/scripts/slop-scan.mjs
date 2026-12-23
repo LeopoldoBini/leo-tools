@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// slop-scan — pasada mecánica de AI slop visual sobre código de interfaz.
+// slop-scan — pasada mecánica de AI slop, visual y de texto, sobre código de interfaz.
 //
 //   node slop-scan.mjs <archivo|carpeta>... [--json]   escanea
 //   node slop-scan.mjs --reglas                        lista los indicadores
@@ -16,6 +16,7 @@ const IGNORAR = new Set(["node_modules", "dist", "build", ".git", ".next", ".sve
 
 // minimo: cuántas apariciones en un mismo archivo hacen falta para que cuente.
 // Lo que es tic por presencia lleva 1; lo que es tic por abuso, más.
+// junto: la regla solo cuenta si el archivo también contiene esto.
 export const REGLAS = [
   // Tipografía
   { id: "tracking-negativo", grupo: "tipografía", minimo: 1, que: "letter-spacing negativo en títulos", re: /\btracking-(?:tight|tighter|\[-[^\]]+\])|letter-spacing:\s*-/g },
@@ -48,6 +49,13 @@ export const REGLAS = [
   { id: "blob-difuso", grupo: "color", minimo: 1, que: "manchas de color difuminadas de fondo", re: /\bblur-(?:2xl|3xl|\[\d{2,}px\])/g },
   { id: "fondo-crema", grupo: "color", minimo: 1, que: "fondo crema o pergamino, el slop que reemplazó al violeta", re: /\bbg-(?:amber|orange|yellow|stone)-50\b|#(?:faf7f2|f5f0e8|fdf6e3|faf3e0|f5f1e8|fbf8f1|f7f3ea)\b/gi },
   { id: "dithering", grupo: "color", minimo: 1, que: "dithering o imágenes ASCII", re: /dither|[░▒▓█]{3,}|[╔╗╚╝═║]{3,}/gi },
+  // Texto en castellano. prosa: se busca sin los comentarios del código.
+  { id: "contraste-armado", grupo: "texto", minimo: 1, prosa: true, que: "«no es X, es Y»: contraste armado", re: /(?<!\p{L})no (?:es|son|se trata de) [^.,;:<>{}"`\n]{2,60}[.,;:]\s+(?:es|son|sino|se trata de)(?!\p{L})/giu },
+  { id: "no-solo-sino", grupo: "texto", minimo: 1, prosa: true, que: "«no solo X, sino también Y»", re: /(?<!\p{L})no (?:solo|sólo|solamente) [^.<>{}"`\n]{2,100}(?<!\p{L})sino(?!\p{L})/giu },
+  { id: "carraspeo", grupo: "texto", minimo: 1, prosa: true, que: "arranque que anuncia en vez de decir («cabe destacar», «hoy en día»)", re: /cabe (?:destacar|mencionar|señalar|resaltar)|es importante (?:destacar|mencionar|señalar|recordar) que|hoy en día|en el mundo actual|en la era digital|sin lugar a dudas/gi },
+  { id: "frase-hecha", grupo: "texto", minimo: 1, prosa: true, que: "frase de folleto que firmaría cualquiera", re: /(?:al|el|un) (?:siguiente|próximo) nivel|soluciones (?:integrales|innovadoras|a (?:tu|su) medida)|todo lo que necesit[aá]s|todo en un solo lugar|en cada paso del camino|potenci[aá] (?:tu|tus|su) |transform[aá] (?:tu|la forma)|llev[aá] tu [^.<>{}"`\n]{2,30} a otro nivel/gi },
+  { id: "cola-de-gerundio", grupo: "texto", minimo: 1, prosa: true, que: "beneficio colgado de un gerundio («…, garantizando…»)", re: /, (?:logrando|permitiendo|garantizando|asegurando|brindando|ofreciendo|generando|facilitando|potenciando)(?:te|le|les|nos)?(?!\p{L})/giu },
+  { id: "voseo-con-tuteo", grupo: "texto", minimo: 1, prosa: true, que: "tuteo en un archivo que también vosea", re: /(?<!\p{L})(?:tienes|puedes|quieres|necesitas|eres|debes|sabes|contigo)(?!\p{L})/giu, junto: /(?<!\p{L})(?:tenés|podés|querés|necesitás|sos|debés|sabés|vos)(?!\p{L})/iu },
 ];
 
 // components/ui es el kit vendorizado (shadcn y similares): es el sistema del proyecto,
@@ -77,12 +85,21 @@ function lineaDe(texto, indice) {
   return texto.slice(0, indice).split("\n").length;
 }
 
+// Borra los comentarios sin mover ninguna línea ni columna.
+function sinComentarios(texto) {
+  const blanco = (s) => s.replace(/[^\n]/g, " ");
+  return texto.replace(/\/\*[\s\S]*?\*\/|<!--[\s\S]*?-->|(?<![:\w"'`\/])\/\/[^\n]*/g, blanco);
+}
+
 // Escanea rutas y devuelve el informe. Es la interfaz que usan la CLI y los tests.
 export function escanear(rutas, base = process.cwd()) {
   const hallazgos = {};
   for (const archivo of rutas.flatMap((r) => archivos(r))) {
-    const texto = readFileSync(archivo, "utf8");
+    const crudo = readFileSync(archivo, "utf8");
+    const prosa = sinComentarios(crudo);
     for (const regla of REGLAS) {
+      const texto = regla.prosa ? prosa : crudo;
+      if (regla.junto && !regla.junto.test(texto)) continue;
       const matches = [...texto.matchAll(regla.re)];
       const peso = regla.distintos ? new Set(matches.map((m) => m[0])).size : matches.length;
       if (peso < regla.minimo) continue;

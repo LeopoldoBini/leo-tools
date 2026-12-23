@@ -1,5 +1,12 @@
 # CHANGELOG — interface-lens
 
+## 2.3.0 — 2026-12-23
+
+- **Nuevo:** `/copy` y `references/copy.md`: escribir o corregir el texto de una página en
+  castellano. Destilado de marketingskills y stop-slop-spanish (MIT).
+- **Detector:** grupo `texto`, seis indicadores mecánicos en castellano; no mira los comentarios.
+- **`/glow-up` y `/ui-judge`:** usan `copy.md` cuando la vista le habla a un visitante.
+
 ## 2.0.0 — 2026-11-13
 
 De cinco skills a dos, ambas visibles al modelo. En cien días de uso medido, las tres

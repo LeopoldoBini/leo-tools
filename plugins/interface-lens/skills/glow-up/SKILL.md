@@ -20,8 +20,9 @@ hace solo: tiende a agregar.
 
 1. `${CLAUDE_PLUGIN_ROOT}/references/slop.md` — qué se resta y con qué detector.
 2. `${CLAUDE_PLUGIN_ROOT}/references/craft.md` — las diez reglas del pase visual.
-3. `${CLAUDE_PLUGIN_ROOT}/references/ab-pairs.md`, sección **los siete lugares donde vive un delta** — el pase funcional.
-4. Si la vista es un listado, una búsqueda o un filtro: `${CLAUDE_PLUGIN_ROOT}/references/listados.md`.
+3. Si la vista le habla a un visitante (landing, sitio, precios): `${CLAUDE_PLUGIN_ROOT}/references/copy.md`.
+4. `${CLAUDE_PLUGIN_ROOT}/references/ab-pairs.md`, sección **los siete lugares donde vive un delta** — el pase funcional.
+5. Si la vista es un listado, una búsqueda o un filtro: `${CLAUDE_PLUGIN_ROOT}/references/listados.md`.
 
 `principles.md` solo si necesitás el nombre canónico de un principio. Nada más se lee.
 
@@ -57,6 +58,7 @@ Con la salida del detector y la tabla de juicio de `slop.md` sobre el screenshot
 
 - Sacá cada indicador que ninguna marca pidió, con la receta de **cómo se resta**.
 - Borrá lo duplicado en pantalla: el mismo dato o la misma idea dicha dos veces.
+- Si la vista le habla a un visitante, reescribí el texto que suena a IA con `copy.md`: §2 dice cuánto tocar, §4 y §5 qué cambiar. Ninguna afirmación nueva sin fuente.
 - Lo que el sistema del proyecto usa a propósito queda: es identidad, no slop.
 
 El paso cierra cuando cada hallazgo del detector está **restado o justificado** en una

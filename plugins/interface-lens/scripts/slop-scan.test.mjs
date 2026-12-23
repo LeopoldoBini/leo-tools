@@ -28,3 +28,13 @@ test("cada hallazgo apunta a archivo:línea real", () => {
   const h = escanear([fx("slop.tsx")]).hallazgos.find((x) => x.id === "numeracion");
   assert.match(h.lugares[0], /slop\.tsx:5$/);
 });
+
+test("un texto de folleto en castellano prende los seis indicadores de texto", () => {
+  const informe = escanear([fx("texto-slop.astro")]);
+  assert.deepEqual(ids(informe), ["carraspeo", "cola-de-gerundio", "contraste-armado", "frase-hecha", "no-solo-sino", "voseo-con-tuteo"]);
+  assert.match(informe.hallazgos.find((h) => h.id === "contraste-armado").lugares[0], /texto-slop\.astro:5$/);
+});
+
+test("un texto llano sale limpio, y los comentarios del código no cuentan", () => {
+  assert.deepEqual(ids(escanear([fx("texto-limpio.astro")])), []);
+});

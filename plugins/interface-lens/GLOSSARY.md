@@ -1,6 +1,6 @@
 # GLOSSARY.md — lenguaje compartido de interface-lens
 
-Glosario canónico del dominio. Las dos skills razonan con este modelo mental; los
+Glosario canónico del dominio. Las skills razonan con este modelo mental; los
 términos de acá son los únicos nombres válidos para estos conceptos.
 
 `/glow-up` es la excepción parcial: **aplica** en vez de juzgar, así que usa estos

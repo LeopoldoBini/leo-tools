@@ -1,4 +1,4 @@
-# AI slop visual — cómo se reconoce una interfaz hecha por IA sin criterio
+# AI slop — cómo se reconoce una interfaz hecha por IA sin criterio
 
 Lo usan `/glow-up` (para restarlo) y `/ui-judge` (para señalarlo). El slop no es un error
 suelto: es la **acumulación** de tics que el modelo repite porque se entrenó con las
@@ -29,6 +29,8 @@ Leelo como insumo, no como sentencia:
   ninguna marca pidió.
 - **Pasar en limpio no prueba nada.** El detector no ve la composición. La capa de
   juicio es obligatoria igual.
+
+El grupo `texto` mide el copy en castellano; cómo se arregla lo dice `copy.md`.
 
 ## Indicadores de juicio
 

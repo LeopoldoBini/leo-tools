@@ -8,7 +8,7 @@ prueba del arrepentimiento de Nir Eyal.
 
 La IA genera interfaces con los mismos tics (gradientes, eyebrows, pills, bordes en todo,
 texto que se repite) y con la psicología del enganche apuntada a capturar en vez de
-servir. Este plugin resta lo primero y vigila lo segundo, en dos skills que el agente
+servir. Este plugin resta lo primero y vigila lo segundo, en tres skills que el agente
 carga solo cuando está haciendo o revisando UI.
 
 ## Skills
@@ -16,9 +16,10 @@ carga solo cuando está haciendo o revisando UI.
 | Skill | Verbo | Qué hace |
 |---|---|---|
 | `/glow-up` | **Aplicar** | Edita la vista: resta el slop, aplica las diez reglas de craft, el pase de fricción (menos opciones a la vez, convenciones, confirmar solo lo irreversible) y el pase funcional, y verifica con screenshot y detector antes/después. |
+| `/copy` | **Escribir** | Escribe o corrige el texto de una página: junta los hechos, arma el argumento, prueba cada línea y saca los tics de IA en castellano. |
 | `/ui-judge` | **Juzgar** | Solo lee: slop, uso y terminación, y —si la pantalla pide un compromiso— dark patterns con asimetría de fricción. Hallazgos con `archivo:línea`. |
 
-Las dos son visibles al modelo: una skill que depende de que alguien se acuerde de
+Las tres son visibles al modelo: una skill que depende de que alguien se acuerde de
 invocarla no se usa. Ninguna orquesta.
 
 ## El detector
@@ -39,13 +40,14 @@ interface-lens/
   references/
     slop.md                  ← AI slop: cómo correr el detector, indicadores de juicio, cómo se resta
     craft.md                 ← cómo se ve una UI terminada: las diez reglas de ejecución
+    copy.md                  ← el texto: hechos, argumento, prueba de cada línea, tics en castellano
     ab-pairs.md              ← la pregunta, el canje, los siete lugares de un delta
     dark-patterns.md         ← taxonomía operativa con señales de código por patrón
     principles.md            ← catálogo de 37 principios (familias A–G), nombres canónicos
   scripts/
     slop-scan.mjs            ← detector mecánico (+ test y fixtures)
   skills/
-    glow-up/  ui-judge/
+    glow-up/  copy/  ui-judge/
 ```
 
 ## Principios de diseño del plugin
@@ -70,4 +72,4 @@ Can't Stop Using"* (`2TlIg3VokY8`, familias A–F) y *"Top 3 UX/UI Redesigns"*
 (`zr37ibqXl1U`, familia G y el método del par) —, cruzado con BJ Fogg (B=MAP), Nir Eyal
 (*Hooked*), [Laws of UX](https://lawsofux.com/) (Jon Yablonski), Kahneman & Tversky y
 Cialdini, más la capa ética (taxonomía de dark patterns, prueba del arrepentimiento,
-time-well-spent). Las citas por familia están en `references/`.
+time-well-spent). El copy viene de `marketingskills` y `stop-slop-spanish` (MIT). Las citas por familia están en `references/`.
