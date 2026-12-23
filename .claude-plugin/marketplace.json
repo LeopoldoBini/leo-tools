@@ -40,7 +40,7 @@
     {
       "name": "interface-lens",
       "description": "Interfaces sin AI slop: /glow-up deja una vista hermosa y más usable editando el código, /copy escribe el texto para que convenza, /ui-judge audita con evidencia, y un detector mide el slop antes y después.",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "author": {
         "name": "Leopoldo Bini"
       },

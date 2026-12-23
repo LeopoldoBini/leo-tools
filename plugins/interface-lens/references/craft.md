@@ -76,6 +76,7 @@ Todo elemento interactivo tiene los seis: **hover**, **focus-visible**, **active
 | Diálogo | El foco entra al abrir, no se escapa mientras está abierto y vuelve al cerrar |
 
 - **Todo control tiene nombre**, y no se repite en la vista: en una tabla, «Acciones de Ana Díaz», no veinte «Acciones». Lo usan los lectores de pantalla y los agentes que operan la página.
+- **Formularios que el navegador entiende**: un `form` real con su botón de envío, `label` visible y, en cada campo, el `type`, `name`, `autocomplete` y `required` que le tocan. El celular abre el teclado justo, el navegador completa solo y un agente sabe qué va en cada campo.
 - **El comportamiento no se escribe a mano**: primero el elemento nativo, después la librería que el proyecto ya tiene (Radix, Base UI, React Aria, UI SDK). Un `div` con `role="listbox"`, `"menu"` o `"dialog"` al lado de una de ellas casi siempre es un bug. Sumar una librería nueva es decisión del proyecto, no de un pulido.
 
 ## 8. Movimiento

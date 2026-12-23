@@ -1,5 +1,9 @@
 # CHANGELOG — interface-lens
 
+## 2.4.1 — 2026-12-23
+
+- **`craft.md` §7:** formularios que el navegador entiende, útiles para personas y agentes.
+
 ## 2.4.0 — 2026-12-23
 
 - **`craft.md` §7:** teclado según el tipo de control, nombre único por control y
