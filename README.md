@@ -10,7 +10,6 @@ sin depender del resto del stack. Lo que solo tiene sentido junto con el pipelin
 |--------|----------|-----------|
 | **[clickup](#clickup)** | Integración completa con la API de ClickUp vía curl (100+ endpoints), sin MCP | Productividad |
 | **adr-sync** | Mantiene los ADR consistentes con el resto de la documentación del proyecto | Documentación |
-| **qa-forge** | QA autónomo: plan de pruebas P0-P3 sobre el código, ejecución vía Playwright y reporte de bugs | Testing |
 | **interface-lens** | Psicología UX con brújula ética: `/ui-judge`, `/ux-design`, `/dark-pattern-scan` | Diseño |
 | **memory-flow** | `/revisar_memoria` — barrido batch de la memoria del proyecto, con graduaciones propuestas | Productividad |
 | **yt-transcript** | `/yt-transcript` — transcript de YouTube a un archivo central, con resumen e índice | Productividad |

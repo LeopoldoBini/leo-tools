@@ -58,17 +58,6 @@
       "category": "productivity"
     },
     {
-      "name": "qa-forge",
-      "description": "Autonomous QA testing plugin. Analyzes source code to understand features, generates exhaustive test plans (P0-P3), executes tests via Playwright MCP, and produces professional bug reports with screenshots and reproduction steps. Includes qa-planning and qa-execution skills, qa-operator agent, and per-project configuration.",
-      "version": "1.1.0",
-      "author": {
-        "name": "Leopoldo Bini",
-        "email": "leobini@gmail.com"
-      },
-      "source": "./plugins/qa-forge",
-      "category": "testing"
-    },
-    {
       "name": "spawn-sesion",
       "description": "Abrir otra sesión de Claude Code con el encargo adentro —acá, en otra carpeta o en otra máquina de la flota— y hablarle con sesion, y que toda sesión arranque sabiendo si su repo está al día con GitHub.",
       "version": "2.2.0",
