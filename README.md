@@ -12,7 +12,6 @@ sin depender del resto del stack. Lo que solo tiene sentido junto con el pipelin
 | **adr-sync** | Mantiene los ADR consistentes con el resto de la documentación del proyecto | Documentación |
 | **interface-lens** | Psicología UX con brújula ética: `/ui-judge`, `/ux-design`, `/dark-pattern-scan` | Diseño |
 | **memory-flow** | `/revisar_memoria` — barrido batch de la memoria del proyecto, con graduaciones propuestas | Productividad |
-| **yt-transcript** | `/yt-transcript` — transcript de YouTube a un archivo central, con resumen e índice | Productividad |
 | **voice-checkpoint** | `/analizar` — checkpoint de comprensión para dictado por voz, antes de tocar nada | Productividad |
 | **al-grano** | `/en-que-estamos` pone al día al volver a una sesión y dice si seguir, esperar o cerrar; `/al-grano` rehace lo último como parte corto; `/modo-al-grano` deja la sesión así | Productividad |
 

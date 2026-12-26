@@ -76,16 +76,6 @@
       },
       "source": "./plugins/voice-checkpoint",
       "category": "productivity"
-    },
-    {
-      "name": "yt-transcript",
-      "description": "Transcript de videos de YouTube a un archivo central con índice y resumen en español con timestamps anclados. Captions vía yt-dlp, con fallback a Whisper local cuando el video no tiene subtítulos.",
-      "version": "1.1.0",
-      "author": {
-        "name": "Leopoldo Bini"
-      },
-      "source": "./plugins/yt-transcript",
-      "category": "productivity"
     }
   ]
 }
